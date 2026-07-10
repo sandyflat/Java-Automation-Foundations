@@ -19,11 +19,19 @@ public class ShapeTest {
         
         Shape shape1 = new Circle(5.0);
         System.out.println("Area of circle is " + shape1.area());
-        0
         Shape shape2 = new Rectangle(5.0,8.0);
         System.out.println("Area of rectangle is " + shape2.area());
         
         System.out.println("--------------");
+        
+        Shape[] shapes = new Shape[3];
+        shapes[0] = new Circle(4.0);
+        shapes[1] = new Rectangle(4.0,8.0);
+        shapes[2] = new Circle(8.0);
+        
+        for(Shape shape : shapes){
+            System.out.println("Area : "+ shape.area());
+        }
     }
 
 }
