@@ -1,4 +1,7 @@
-
+/*
+Create an interface Shape with method area(). Implement it in classes Circle 
+and Rectangle.
+*/
 package com.sandyflat.javaautomationfoundations.OOPs.Basic.Question3;
 
 public class ShapeTest {

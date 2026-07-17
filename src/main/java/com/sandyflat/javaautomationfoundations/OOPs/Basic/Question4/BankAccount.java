@@ -1,8 +1,4 @@
-/*
- Create a class BankAccount with private field balance. Add public methods 
-deposit() and withdraw() to demonstrate encapsulation (balance should not be 
-directly accessible).
-*/
+
 package com.sandyflat.javaautomationfoundations.OOPs.Basic.Question4;
 
 public class BankAccount {
